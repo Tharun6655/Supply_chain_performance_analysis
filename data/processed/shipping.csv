@@ -1,0 +1,27 @@
+shipping_id,shipping_mode,delivery_status,days_for_shipping_real,days_for_shipment_scheduled
+1,Standard Class,Advance shipping,3,4
+2,Standard Class,Late delivery,5,4
+3,Standard Class,Shipping on time,4,4
+4,Standard Class,Advance shipping,2,4
+5,Standard Class,Shipping canceled,6,4
+6,First Class,Late delivery,2,1
+7,Second Class,Late delivery,3,2
+8,Second Class,Shipping canceled,6,2
+9,Second Class,Late delivery,5,2
+10,Second Class,Late delivery,4,2
+11,Same Day,Shipping on time,0,0
+12,Second Class,Shipping canceled,3,2
+13,Second Class,Shipping canceled,2,2
+14,Second Class,Late delivery,6,2
+15,Standard Class,Late delivery,6,4
+16,Same Day,Late delivery,1,0
+17,Same Day,Shipping canceled,1,0
+18,Second Class,Shipping on time,2,2
+19,Standard Class,Shipping canceled,5,4
+20,Standard Class,Shipping canceled,2,4
+21,Standard Class,Shipping canceled,3,4
+22,Standard Class,Shipping canceled,4,4
+23,Second Class,Shipping canceled,5,2
+24,First Class,Shipping canceled,2,1
+25,Same Day,Shipping canceled,0,0
+26,Second Class,Shipping canceled,4,2

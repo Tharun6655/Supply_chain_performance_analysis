@@ -1,0 +1,38 @@
+__pycache__/
+
+.ipynb_checkpoints/
+
+*.pyc
+
+*.pyo
+
+*.log
+
+venv/
+
+.env
+
+.DS_Store
+
+*.pbix.autorecovery
+
+Thumbs.db
+
+# Large datasets
+data/processed/orders.csv
+data/processed/SupplyChain_Final.csv 
+
+# Python
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# Environment
+venv/
+.env
+
+# Large datasets
+data/processed/SupplyChain_Final.csv
+data/processed/orders.csv
+data/raw/DataCoSupplyChainDataset.csv
+data/cleaned/SupplyChain_Cleaned.csv
