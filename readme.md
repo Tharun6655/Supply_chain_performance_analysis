@@ -387,15 +387,23 @@ powerbi/Analysis.pbix
 ---
 
 outputs 
+
+
 <img width="635" height="357" alt="spa1" src="https://github.com/user-attachments/assets/6c2341b8-4c71-4c79-adf9-f00189a1e59e" />
+
 
 <img width="637" height="355" alt="spa2" src="https://github.com/user-attachments/assets/1e2d31d5-a7ab-48db-8e4f-b8db0961bcab" />
 
+
 <img width="638" height="356" alt="spa3" src="https://github.com/user-attachments/assets/77a68c4a-ca09-489b-9d67-0bbbcb282584" />
+
 
 <img width="633" height="355" alt="spa4" src="https://github.com/user-attachments/assets/be852373-a5fa-44bf-a8db-ed9df933efd7" />
 
+
 <img width="641" height="357" alt="spa5" src="https://github.com/user-attachments/assets/240ba1a1-ef11-4be1-abf3-7ca7dbff59bd" />
+
+
 
 
 
